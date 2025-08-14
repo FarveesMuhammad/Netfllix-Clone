@@ -1,0 +1,21 @@
+import Footer from "../component/Footer";
+import Nav from "../component/Nav";
+import Questions from "../component/Questions";
+import Reasons from "../component/Reasons";
+import Subscription from "../component/Subscription";
+import Trends from "../component/Trends";
+
+const Home = () => {
+  return (
+    <div className="bg-black px-10 text-white">
+      <Nav />
+      <Trends/>
+      <Reasons />
+      <Questions />
+      <Subscription/>
+      <Footer />
+    </div>
+  )
+}
+
+export default Home
