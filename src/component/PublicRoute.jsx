@@ -7,7 +7,8 @@ export default function PublicRoute({children}){
 
     if(loading) return null;
 
-    return currentUser ? < Navigate to="/home" replace/> : children;
+    return currentUser ? < Navigate to="/home" replace/> : 
+    children    
 
 
 }
